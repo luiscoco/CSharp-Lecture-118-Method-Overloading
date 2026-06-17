@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MethodOverloadingLab.Tests/MethodOverloadingLab.Tests.csproj" />
+  <Project Path="MethodOverloadingLab/MethodOverloadingLab.csproj" />
+</Solution>
